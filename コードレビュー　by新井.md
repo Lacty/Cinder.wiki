@@ -13,4 +13,5 @@ struct AngleStatus {
   }
 
 を↓の感じにすれば全部にconstをつけなくてすみます。
+
 const AngleStatus angle_status;
